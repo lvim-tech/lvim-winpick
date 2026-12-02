@@ -37,6 +37,8 @@ vim.pack.add({
 require("lvim-winpick").setup({})
 ```
 
+lvim-pack installs the required plugins by itself (from `lua/lvim-winpick/pack.lua`); with any other manager list them as above.
+
 `setup()` is optional (the defaults work) — call it to change options, bind the badge highlights,
 or register `:LvimWinPick`.
 
